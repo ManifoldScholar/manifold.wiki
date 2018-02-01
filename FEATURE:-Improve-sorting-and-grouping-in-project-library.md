@@ -4,5 +4,5 @@ Projects hosted on Manifold are currently listed in alphabetical order based on 
 
 ## User Stories
 
-As a publisher managing content in Manifold,
-  test
+* As a publisher managing content in Manifold,
+  * test test
