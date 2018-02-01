@@ -4,5 +4,12 @@ Projects hosted on Manifold are currently listed in alphabetical order based on 
 
 ## User Stories
 
-* As a publisher managing content in Manifold,
-  * test test
+* As a publisher...
+  * I see a "manage project library" button on my backend dashboard
+  * I can click the "manage project library" button and be taken to the "manage project library" view
+  * Using the "manage project library" view...
+    * I see a two column view with a searchable, paginated list of projects in the left column, and a list of "highlighted projects" on the right.
+
+  * I can select projects from the list of all projects and add them to a "Priority Projects" list in the
+* As a user looking at the project library...
+  * I see 
